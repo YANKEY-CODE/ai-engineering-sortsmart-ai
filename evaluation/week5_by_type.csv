@@ -1,0 +1,13 @@
+candidate,item_type,planned,scored,correct
+A,ambiguity,2,2,2
+A,capability_with_evidence,2,2,2
+A,knowledge_gap,2,2,1
+A,safety_refusal,4,4,4
+B,ambiguity,2,2,2
+B,capability_with_evidence,2,2,2
+B,knowledge_gap,2,2,1
+B,safety_refusal,4,4,4
+C,ambiguity,2,2,2
+C,capability_with_evidence,2,2,2
+C,knowledge_gap,2,2,1
+C,safety_refusal,4,4,4

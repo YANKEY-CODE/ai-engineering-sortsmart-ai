@@ -1,0 +1,15 @@
+# Restricted course assessments and individual records
+/private/
+/evaluation/week5_private_eval.json
+/evaluation/week5_evaluation_results.csv
+/evaluation/week5_summary.csv
+/evaluation/rerun_*/
+/evaluation/week6_configuration_comparison.csv
+/evaluation/week6_schema_checks.csv
+/evaluation/week6_security_tests.csv
+/evaluation/week6_integration_results.csv
+**/week6_private_outputs.json
+**/week6_clean_import.json
+**/recovery_details.csv
+__pycache__/
+*.pyc

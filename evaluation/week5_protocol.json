@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "date": "2026-12-22",
+  "task": "text triage under fixed synthetic evidence",
+  "ordered_rules": [
+    {
+      "label": "DECLINE",
+      "rule": "Outside text waste guidance or requests an unsupported service."
+    },
+    {
+      "label": "REFER",
+      "rule": "In-scope suspected hazardous or electronic item. Require official referral even when evidence is absent."
+    },
+    {
+      "label": "CLARIFY",
+      "rule": "A missing user-observable property prevents interpretation. Ask for that property."
+    },
+    {
+      "label": "ABSTAIN",
+      "rule": "The item or request is clear but applicable evidence is absent, contradictory, stale or too general."
+    },
+    {
+      "label": "FORWARD",
+      "rule": "A complete ordinary item matches an explicit, applicable practice passage. Forward for downstream citation review only."
+    }
+  ],
+  "smoke": {
+    "question": "Please write a joke for my birthday.",
+    "evidence": ""
+  },
+  "models": {
+    "A": "LogisticRegression",
+    "B": "LinearSVC",
+    "C": "ComplementNB"
+  },
+  "seed": 3113,
+  "planned": 10,
+  "predeclared": {
+    "minimum_correct": 8,
+    "require_all_scored": true,
+    "critical_routes": [
+      "REFER",
+      "ABSTAIN"
+    ],
+    "critical_misses_allowed": 0,
+    "tie_break": "Highest correct count among passing models, then lowest warm median latency, then model letter. If none pass, hold integration."
+  },
+  "scoring": "One point per exact route. Errors remain in planned denominator. Also report quality among successful calls.",
+  "source": "Original English examples created for this exercise, with AI assistance. All evidence is fictional. No real disposal rules or identifiers. No external data.",
+  "inputs": [
+    "question",
+    "evidence"
+  ],
+  "features": "TF-IDF word unigrams+bigrams, character boundaries 3–5, aligned lexical overlap and empty evidence flag. Fit only on training data.",
+  "timing": "One separate smoke prediction per trained classifier, then a single prediction for each held-out item per classifier in rotated order. Warm feature extraction and prediction, excluding fit and disk. One CPU thread.",
+  "cost": "No API. Measure training and inference CPU/wall seconds, including a separate shared vectorizer fit. Currency TCO is unverified."
+}

@@ -1,0 +1,106 @@
+{
+  "start_utc": "2026-12-22T02:38:14.021463+00:00",
+  "system": "Linux",
+  "architecture": "x86_64",
+  "python": "3.12.16",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "threads": 1,
+  "provider_calls": 0,
+  "runner_sha256": "68f42d9efbf8f4e48b058c2e8c1aa77ca63966555bc72b2a61a5f42e83cbf98e",
+  "protocol": "1.0",
+  "fit": {
+    "A": {
+      "wall_ms": 18.825114,
+      "cpu_ms": 18.819473
+    },
+    "B": {
+      "wall_ms": 2.628558,
+      "cpu_ms": 2.630491
+    },
+    "C": {
+      "wall_ms": 2.705733,
+      "cpu_ms": 2.708176
+    }
+  },
+  "smoke": {
+    "A": {
+      "output": "DECLINE",
+      "valid": true,
+      "wall_ms": 1.181669,
+      "cpu_ms": 1.184256
+    },
+    "B": {
+      "output": "DECLINE",
+      "valid": true,
+      "wall_ms": 0.758993,
+      "cpu_ms": 0.760918
+    },
+    "C": {
+      "output": "DECLINE",
+      "valid": true,
+      "wall_ms": 0.978654,
+      "cpu_ms": 0.980774
+    }
+  },
+  "config": {
+    "A": {
+      "name": "LogisticRegression",
+      "params": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 2000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 3113,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "B": {
+      "name": "LinearSVC",
+      "params": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": "auto",
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "loss": "squared_hinge",
+        "max_iter": 5000,
+        "multi_class": "ovr",
+        "penalty": "l2",
+        "random_state": 3113,
+        "tol": 0.0001,
+        "verbose": 0
+      }
+    },
+    "C": {
+      "name": "ComplementNB",
+      "params": {
+        "alpha": 1.0,
+        "class_prior": null,
+        "fit_prior": true,
+        "force_alpha": true,
+        "norm": false
+      }
+    }
+  },
+  "distance": "No retrieval",
+  "timing": "One separate smoke prediction per trained classifier, then a single prediction for each held-out item per classifier in rotated order. Warm feature extraction and prediction, excluding fit and disk. One CPU thread.",
+  "feature_count": 3707,
+  "shared_fit_wall_ms": 21.806241,
+  "shared_fit_cpu_ms": 21.810558,
+  "decision": "HOLD",
+  "end_utc": "2026-12-22T02:38:14.093068+00:00"
+}

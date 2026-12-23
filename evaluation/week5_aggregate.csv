@@ -1,0 +1,4 @@
+candidate,planned,attempted,completed,scored,errors,correct,quality_planned,quality_completed,critical_misses,median_ms,maximum_ms,inference_wall_ms,inference_cpu_ms,acceptance
+A,10,10,10,10,0,9,0.9,0.9,1,0.6362075,1.000376,6.763414,6.778149,FAIL
+B,10,10,10,10,0,9,0.9,0.9,1,0.5931185,0.898483,6.328418,6.342583,FAIL
+C,10,10,10,10,0,9,0.9,0.9,1,0.623178,0.775607,6.296179,6.309755,FAIL

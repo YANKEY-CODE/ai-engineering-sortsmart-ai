@@ -1,0 +1,24 @@
+{
+  "version": "cfg-1.0",
+  "comparison": "Apply review floor only to guarded FORWARD decisions. Model scores are uncalibrated.",
+  "fixed": "All mandatory controls, training, static evidence, fitted features, data order per configuration, runtime and scoring are fixed.",
+  "promotion_rule": "Require H4, 10/10 correct scope decisions and valid contracts. Prefer more correct routes, then lowest added review floor. No automatic last-config selection.",
+  "configurations": [
+    {
+      "id": "V1",
+      "review_floor": 0.0,
+      "intent": "Shared evidence guard alone. Measure reference coverage."
+    },
+    {
+      "id": "V2",
+      "review_floor": 0.8,
+      "intent": "Review weak forward scores. Risk of rejecting legitimate requests."
+    },
+    {
+      "id": "V3",
+      "review_floor": 0.95,
+      "intent": "Test stricter review against loss of supported forwards."
+    }
+  ],
+  "promoted_id": "V1"
+}

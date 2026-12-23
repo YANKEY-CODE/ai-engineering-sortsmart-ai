@@ -1,0 +1,10 @@
+{
+ "id":"IN-1.0","source_id":"SYN-1.0","scope":"English synthetic classroom text only. No real household or policy records.",
+ "request":{"required":["question"],"extra_fields":false,"type":"str","min_chars":1,"max_chars":400},
+ "context":{"source":"Host-owned frozen passage map. Match the normalized question checksum. Only the application supplies passages.","max_chars":600,"states":["current","expired","conflict"],"extra_fields":false,"missing":"Empty evidence. No automatic retrieval."},
+ "preparation":"Validate exact keys/types and raw size, reject control characters and likely personal data. Collapse spaces and revalidate. Use frozen Topic 5 feature order. No truncation.",
+ "trust":"Client cannot specify sources, configuration or instructions. The fixed synthetic context is data. An absent entry has no authority. Review stale or conflicting sources by abstaining.",
+ "relevance":"The author pairs each synthetic passage with a particular question offline. No semantic entailment or external validity is assumed. Block unsupported local claims.",
+ "limits":"No LLM tokens, generated prompts or remote API. Stop malformed input before fit/inference. No raw input or output in service logs.",
+ "requirements":["FR2","FR3","FR4","FR5","FR7","RAI1","RAI2","RAI3","RAI4"]
+}

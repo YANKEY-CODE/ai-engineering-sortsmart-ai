@@ -1,0 +1,9 @@
+{
+ "version":"SC-1.0",
+ "required":{"action":"str","route":"str","status":"str","needs_review":"bool","score":"float or null","called":"bool","transformed":"bool","source_ref":"str or null","versions":"dict"},
+ "additional_properties":false,
+ "score":"Finite maximum model class score in [0,1], uncalibrated. Never report it for an overridden decision, refusal, review or error.",
+ "conditions":"ALLOW requires FORWARD and a source ID with a score. REVIEW carries no free text. A pre-model stop cannot report a score or any source. Map route to action and status with controls_v1.json.",
+ "version_fields":["service","model","config","input","output","schema","source","configs"],
+ "on_invalid":"REVIEW / SAFE_ERROR. Zero retries."
+}

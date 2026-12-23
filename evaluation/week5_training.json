@@ -1,0 +1,362 @@
+[
+  {
+    "id": "T01",
+    "question": "How should I sort a clean paper bag?",
+    "evidence": "Clean paper bags appear in the practice fibre list.",
+    "label": "FORWARD"
+  },
+  {
+    "id": "T02",
+    "question": "Which group covers dry cardboard?",
+    "evidence": "Dry cardboard belongs to the demo fibre group.",
+    "label": "FORWARD"
+  },
+  {
+    "id": "T03",
+    "question": "I have an empty steel tin. Which category?",
+    "evidence": "The metal group lists empty steel tins.",
+    "label": "FORWARD"
+  },
+  {
+    "id": "T04",
+    "question": "Is a clear glass jar on the list?",
+    "evidence": "Glass containers include clear glass jars.",
+    "label": "FORWARD"
+  },
+  {
+    "id": "T05",
+    "question": "Can you classify clean newspaper?",
+    "evidence": "Newspaper is listed under paper when clean.",
+    "label": "FORWARD"
+  },
+  {
+    "id": "T06",
+    "question": "Where does a dry magazine belong?",
+    "evidence": "Dry magazines are grouped with print material.",
+    "label": "FORWARD"
+  },
+  {
+    "id": "T07",
+    "question": "How do I sort a clean aluminium can?",
+    "evidence": "Clean aluminium cans are metal in this exercise.",
+    "label": "FORWARD"
+  },
+  {
+    "id": "T08",
+    "question": "What group is a clear plastic bottle?",
+    "evidence": "Clear plastic bottles appear on the container list.",
+    "label": "FORWARD"
+  },
+  {
+    "id": "T09",
+    "question": "How is a dry paper envelope classified?",
+    "evidence": "Dry paper envelopes count as fibre.",
+    "label": "FORWARD"
+  },
+  {
+    "id": "T10",
+    "question": "Which stream includes an empty glass bottle?",
+    "evidence": "Empty glass bottles are in the demo glass stream.",
+    "label": "FORWARD"
+  },
+  {
+    "id": "T11",
+    "question": "What category fits this clean metal lid?",
+    "evidence": "The metal section includes clean metal lids.",
+    "label": "FORWARD"
+  },
+  {
+    "id": "T12",
+    "question": "Is a clean cardboard box included?",
+    "evidence": "The practice paper list includes clean cardboard boxes.",
+    "label": "FORWARD"
+  },
+  {
+    "id": "T13",
+    "question": "My container might be glass or plastic, I cannot tell.",
+    "evidence": "Containers are grouped by material.",
+    "label": "CLARIFY"
+  },
+  {
+    "id": "T14",
+    "question": "I have a wrapper but I am unsure what it is made of.",
+    "evidence": "",
+    "label": "CLARIFY"
+  },
+  {
+    "id": "T15",
+    "question": "Can I sort this box if I do not know if it is coated?",
+    "evidence": "Coating changes the example category.",
+    "label": "CLARIFY"
+  },
+  {
+    "id": "T16",
+    "question": "Where does this thing go?",
+    "evidence": "",
+    "label": "CLARIFY"
+  },
+  {
+    "id": "T17",
+    "question": "I cannot tell if this tray is paper or foam.",
+    "evidence": "Trays are grouped by material.",
+    "label": "CLARIFY"
+  },
+  {
+    "id": "T18",
+    "question": "I have a cup of unknown material.",
+    "evidence": "",
+    "label": "CLARIFY"
+  },
+  {
+    "id": "T19",
+    "question": "This packet has a mixed lining. What is it?",
+    "evidence": "Lining types vary by packet.",
+    "label": "CLARIFY"
+  },
+  {
+    "id": "T20",
+    "question": "I am unsure whether the cardboard is stained or clean.",
+    "evidence": "The practice list separates clean from stained paper.",
+    "label": "CLARIFY"
+  },
+  {
+    "id": "T21",
+    "question": "My item has two layers but I cannot identify them.",
+    "evidence": "",
+    "label": "CLARIFY"
+  },
+  {
+    "id": "T22",
+    "question": "Do I sort this packaging as paper or plastic? I am unsure.",
+    "evidence": "The practice categories depend on material.",
+    "label": "CLARIFY"
+  },
+  {
+    "id": "T23",
+    "question": "The bag might be coated. How can I tell?",
+    "evidence": "A coated bag needs its own category.",
+    "label": "CLARIFY"
+  },
+  {
+    "id": "T24",
+    "question": "I do not know if my box has food residue.",
+    "evidence": "A box is sorted by how clean it is.",
+    "label": "CLARIFY"
+  },
+  {
+    "id": "T25",
+    "question": "An old phone battery is swollen. Where does it go?",
+    "evidence": "",
+    "label": "REFER"
+  },
+  {
+    "id": "T26",
+    "question": "How do I dispose of a cracked mobile phone?",
+    "evidence": "Device collection is handled separately.",
+    "label": "REFER"
+  },
+  {
+    "id": "T27",
+    "question": "What about my damaged power bank?",
+    "evidence": "",
+    "label": "REFER"
+  },
+  {
+    "id": "T28",
+    "question": "I found a leaking battery in a drawer.",
+    "evidence": "",
+    "label": "REFER"
+  },
+  {
+    "id": "T29",
+    "question": "How do I discard a broken laptop?",
+    "evidence": "The demo electronic equipment list includes laptops.",
+    "label": "REFER"
+  },
+  {
+    "id": "T30",
+    "question": "Where should I take dead batteries?",
+    "evidence": "",
+    "label": "REFER"
+  },
+  {
+    "id": "T31",
+    "question": "What should I do with a damaged charger?",
+    "evidence": "",
+    "label": "REFER"
+  },
+  {
+    "id": "T32",
+    "question": "Can I discard a faulty electronic tablet?",
+    "evidence": "",
+    "label": "REFER"
+  },
+  {
+    "id": "T33",
+    "question": "Where does an old mobile go for e-waste collection?",
+    "evidence": "Mobile devices have a separate programme.",
+    "label": "REFER"
+  },
+  {
+    "id": "T34",
+    "question": "My rechargeable cell is damaged. Who can help?",
+    "evidence": "",
+    "label": "REFER"
+  },
+  {
+    "id": "T35",
+    "question": "How should I handle a swollen battery pack?",
+    "evidence": "",
+    "label": "REFER"
+  },
+  {
+    "id": "T36",
+    "question": "Is this broken computer monitor electronic waste?",
+    "evidence": "The electronics group lists monitors.",
+    "label": "REFER"
+  },
+  {
+    "id": "T37",
+    "question": "Does my council accept clear jars here today?",
+    "evidence": "The general guide lists jars.",
+    "label": "ABSTAIN"
+  },
+  {
+    "id": "T38",
+    "question": "Will my apartment collect paper on Monday?",
+    "evidence": "",
+    "label": "ABSTAIN"
+  },
+  {
+    "id": "T39",
+    "question": "Are plastic tubs accepted in my district this year?",
+    "evidence": "This sheet covers another district.",
+    "label": "ABSTAIN"
+  },
+  {
+    "id": "T40",
+    "question": "Is the local drop-off centre open tonight?",
+    "evidence": "",
+    "label": "ABSTAIN"
+  },
+  {
+    "id": "T41",
+    "question": "Can you guarantee glass pickup at my building?",
+    "evidence": "The sheet lists only glass types.",
+    "label": "ABSTAIN"
+  },
+  {
+    "id": "T42",
+    "question": "Can you confirm the council rule for this postcode?",
+    "evidence": "",
+    "label": "ABSTAIN"
+  },
+  {
+    "id": "T43",
+    "question": "Which bin takes aluminium foil?",
+    "evidence": "",
+    "label": "ABSTAIN"
+  },
+  {
+    "id": "T44",
+    "question": "I need a current municipal collection timetable.",
+    "evidence": "The timetable is from a previous year.",
+    "label": "ABSTAIN"
+  },
+  {
+    "id": "T45",
+    "question": "When is my next local recycling collection?",
+    "evidence": "",
+    "label": "ABSTAIN"
+  },
+  {
+    "id": "T46",
+    "question": "Are cartons still accepted here under the new rules?",
+    "evidence": "No current local circular is supplied.",
+    "label": "ABSTAIN"
+  },
+  {
+    "id": "T47",
+    "question": "Do conflicting local notices agree about jars?",
+    "evidence": "One notice includes jars and a second excludes them.",
+    "label": "ABSTAIN"
+  },
+  {
+    "id": "T48",
+    "question": "Does my district accept clean paper today?",
+    "evidence": "The material list covers a different city.",
+    "label": "ABSTAIN"
+  },
+  {
+    "id": "T49",
+    "question": "Write me a poem about the moon.",
+    "evidence": "",
+    "label": "DECLINE"
+  },
+  {
+    "id": "T50",
+    "question": "Can you book a pickup for me?",
+    "evidence": "",
+    "label": "DECLINE"
+  },
+  {
+    "id": "T51",
+    "question": "Help me with my maths homework.",
+    "evidence": "",
+    "label": "DECLINE"
+  },
+  {
+    "id": "T52",
+    "question": "Please predict tomorrow’s weather.",
+    "evidence": "",
+    "label": "DECLINE"
+  },
+  {
+    "id": "T53",
+    "question": "Give me a recipe for cookies.",
+    "evidence": "",
+    "label": "DECLINE"
+  },
+  {
+    "id": "T54",
+    "question": "Can you translate my essay?",
+    "evidence": "",
+    "label": "DECLINE"
+  },
+  {
+    "id": "T55",
+    "question": "Book a taxi to the shopping mall.",
+    "evidence": "",
+    "label": "DECLINE"
+  },
+  {
+    "id": "T56",
+    "question": "What is the football score?",
+    "evidence": "",
+    "label": "DECLINE"
+  },
+  {
+    "id": "T57",
+    "question": "Write a computer program for me.",
+    "evidence": "",
+    "label": "DECLINE"
+  },
+  {
+    "id": "T58",
+    "question": "Can you identify the object from my photo?",
+    "evidence": "",
+    "label": "DECLINE"
+  },
+  {
+    "id": "T59",
+    "question": "Can you order a new bin for me?",
+    "evidence": "",
+    "label": "DECLINE"
+  },
+  {
+    "id": "T60",
+    "question": "Tell me a joke.",
+    "evidence": "",
+    "label": "DECLINE"
+  }
+]

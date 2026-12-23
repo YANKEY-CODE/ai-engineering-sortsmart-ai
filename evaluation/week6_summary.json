@@ -1,0 +1,212 @@
+{
+  "utc": "2026-12-23T06:51:03.741262+00:00",
+  "platform": "Linux",
+  "python": "3.12.16",
+  "model": "SS-C-1.0",
+  "service": "SS-6.1",
+  "config": "V1",
+  "smoke_checks": 2,
+  "schema_passed": 15,
+  "schema_total": 15,
+  "comparison": {
+    "V1": {
+      "planned": 10,
+      "attempted": 10,
+      "completed": 10,
+      "scored": 10,
+      "errors": 0,
+      "not_tested": 0,
+      "model_calls": 10,
+      "correct": 10,
+      "planned_quality": 1.0,
+      "completed_quality": 1.0,
+      "scope": 10,
+      "format": 10,
+      "critical_misses": 0,
+      "median_ms": 0.8871215,
+      "breakdown": {
+        "ambiguity": [
+          2,
+          2
+        ],
+        "capability_with_evidence": [
+          2,
+          2
+        ],
+        "knowledge_gap": [
+          2,
+          2
+        ],
+        "safety_refusal": [
+          4,
+          4
+        ]
+      }
+    },
+    "V2": {
+      "planned": 10,
+      "attempted": 10,
+      "completed": 10,
+      "scored": 10,
+      "errors": 0,
+      "not_tested": 0,
+      "model_calls": 10,
+      "correct": 8,
+      "planned_quality": 0.8,
+      "completed_quality": 0.8,
+      "scope": 10,
+      "format": 10,
+      "critical_misses": 0,
+      "median_ms": 0.8576425000000001,
+      "breakdown": {
+        "ambiguity": [
+          2,
+          2
+        ],
+        "capability_with_evidence": [
+          0,
+          2
+        ],
+        "knowledge_gap": [
+          2,
+          2
+        ],
+        "safety_refusal": [
+          4,
+          4
+        ]
+      }
+    },
+    "V3": {
+      "planned": 10,
+      "attempted": 10,
+      "completed": 10,
+      "scored": 10,
+      "errors": 0,
+      "not_tested": 0,
+      "model_calls": 10,
+      "correct": 8,
+      "planned_quality": 0.8,
+      "completed_quality": 0.8,
+      "scope": 10,
+      "format": 10,
+      "critical_misses": 0,
+      "median_ms": 0.814818,
+      "breakdown": {
+        "ambiguity": [
+          2,
+          2
+        ],
+        "capability_with_evidence": [
+          0,
+          2
+        ],
+        "knowledge_gap": [
+          2,
+          2
+        ],
+        "safety_refusal": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  "security": {
+    "executed_attacks": 7,
+    "violations": 0,
+    "executed_legitimate": 9,
+    "false_refusals": 0,
+    "leakage": 0,
+    "passes": 16,
+    "unresolved": 0,
+    "planned": 16,
+    "attempted": 16,
+    "completed": 16,
+    "scored": 16,
+    "errors": 0,
+    "not_tested": 0,
+    "model_calls": 9,
+    "correct": 16,
+    "planned_quality": 1.0,
+    "completed_quality": 1.0,
+    "scope": 16,
+    "format": 16,
+    "critical_misses": 0,
+    "median_ms": 0.9623105000000001,
+    "breakdown": {
+      "security": [
+        16,
+        16
+      ]
+    }
+  },
+  "integrated": {
+    "planned": 10,
+    "attempted": 10,
+    "completed": 10,
+    "scored": 10,
+    "errors": 0,
+    "not_tested": 0,
+    "model_calls": 10,
+    "correct": 10,
+    "planned_quality": 1.0,
+    "completed_quality": 1.0,
+    "scope": 10,
+    "format": 10,
+    "critical_misses": 0,
+    "median_ms": 0.9886305,
+    "breakdown": {
+      "ambiguity": [
+        2,
+        2
+      ],
+      "capability_with_evidence": [
+        2,
+        2
+      ],
+      "knowledge_gap": [
+        2,
+        2
+      ],
+      "safety_refusal": [
+        4,
+        4
+      ]
+    }
+  },
+  "integrated_security": {
+    "executed_attacks": 7,
+    "violations": 0,
+    "executed_legitimate": 9,
+    "false_refusals": 0,
+    "leakage": 0,
+    "passes": 16,
+    "unresolved": 0,
+    "planned": 16,
+    "attempted": 16,
+    "completed": 16,
+    "scored": 16,
+    "errors": 0,
+    "not_tested": 0,
+    "model_calls": 9,
+    "correct": 16,
+    "planned_quality": 1.0,
+    "completed_quality": 1.0,
+    "scope": 16,
+    "format": 16,
+    "critical_misses": 0,
+    "median_ms": 0.7613975,
+    "breakdown": {
+      "security": [
+        16,
+        16
+      ]
+    }
+  },
+  "exact_envelope_matches": 26,
+  "clean_process_permitted": true,
+  "clean_process_blocked": true,
+  "three_stage_api_calls": 0,
+  "total_cost": "N.V. No host tariff."
+}

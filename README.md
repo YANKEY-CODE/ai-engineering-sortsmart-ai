@@ -2,7 +2,7 @@
 
 > A proposed AI Engineering semester project helping Malaysian households and students understand how to separate household waste and handle common e-waste, using cited public Malaysian guidance.
 
-**Status:** Topic 2 requirements, evaluation plan and conceptual V1 architecture completed. This repository is an engineering record, **not yet a functioning AI application**.
+**Current status.** [Topic 6](docs/week6_integration_report.md) adds a working local router for synthetic practice. Public guidance remains on hold.
 
 ## Problem Statement
 People who want to dispose of everyday waste correctly must interpret material categories, contamination conditions, and local collection requirements across several sources. Wrong assumptions may contaminate recyclable collections or lead to unsafe e-waste disposal. SortSmart AI proposes a document-grounded question-answering assistant that explains classifications in plain language and links to official sources.
@@ -95,3 +95,45 @@ All thresholds are proposed acceptance targets. No prototype implementation or e
 **Observed engineering evidence:** 2 synthetic PDF/TXT sources; 7 prepared paragraph-aware text chunks (160-character maximum); the same output SHA-256 from Part B and Part C; all 8 same-environment repeatability checks passed. These samples are synthetic academic text, **not Malaysian waste guidance**. No LLM, retrieval index, category prediction, official-policy evaluation or safety evaluation was run.
 
 **Data access:** The full derived `prepared_text.jsonl` and chunking comparison are retained in the student's coursework download package instead of this public repository because public redistribution rights for the supplied course text are not established. To regenerate them in an authorised environment, supply `Topic_3_Dummy_Datasets.zip` to the notebook in Google Colab. Before using real SortSmart evidence, review official JPSPN/DOE/KPKT source permission, date, jurisdiction, extraction quality and approval. Earlier Week 1 group follow-ups remain open.
+
+## Topic 5 lab — Model selection for text routing
+
+**22 December 2026 · SS-MSDR v1.0 · HOLD integration.** SortSmart needs to distinguish a missing source from a missing item detail or an unrelated question. I compared logistic regression, a linear support vector classifier and Complement Naive Bayes as local routing models. Each scored 9/10. All missed one required abstention, so none cleared the critical-case rule. The full answer generator is still untested.
+
+- [Model Selection Decision Record](docs/week5_model_selection_decision_record.md) covers the model choices, filters, trade-offs and decision.
+- [Protocol](evaluation/week5_protocol.json), [aggregate results](evaluation/week5_aggregate.csv), [breakdown by probe type](evaluation/week5_by_type.csv) and [runtime](evaluation/week5_runtime.json) document 30 completed calls and zero execution errors.
+- [Python runner](scripts/week5_model_selection.py) uses [pinned packages](requirements-week5.txt), [synthetic training examples](evaluation/week5_training.json) and [input checksums](evaluation/week5_frozen.sha256).
+
+The instructor copy of the Lab 5 ZIP contains the private 10-item test and answer key at `evaluation/week5_private_eval.json` and all individual predictions at `evaluation/week5_evaluation_results.csv`. These are intentionally omitted from the public file set. The complete package also contains the rerun records. In the instructor copy, use Python 3.12, install with `python -m pip install -r requirements-week5.txt` and run `python scripts/week5_model_selection.py`. Each rerun writes to a new folder under evaluation.
+
+The proposal permits controlled development only. The separate SortSmart Topic 4 audit remains unverified. This test used newly authored fictional examples, with no user records, teaching passages, live retrieval or external inference calls. Before integration, confirm the audit and permissions, implement an explicit check for missing evidence and retest on fresh, independently reviewed prompts.
+
+## Topic 6 lab — Integration and guardrails
+
+**23 December 2026 · V1 for local synthetic practice.** The [integration report](docs/week6_integration_report.md) explains why this service may route fictional questions but cannot issue public advice. The [Topic 5 addendum](docs/week5_msdr_addendum.md) records the common evidence check and the [three-model recheck](evaluation/week6_recovery_summary.csv). The original unguarded decision remains on hold.
+
+- **Part A.** The [three configurations](config/integration_configs_v1.json) use the same [classifier and policy](src/model.py). V1 scored 10/10. V2 and V3 each scored 8/10. The [aggregate run record](evaluation/week6_summary.json) contains coverage, error counts and warm timings.
+- **Part B.** See the [input policy](config/input_policy_v1.json), [output schema](config/schema_v1.json) and [controls](config/controls_v1.json). All 15 contract checks and 16 synthetic robustness cases passed.
+- **Part C.** The [service](src/ai_service.py) uses the [frozen decision](config/decision.json) and V1. All 26 regression records matched the earlier runs. The [bundle](config/integration_bundle_v1.json) identifies dependencies, source hashes, approved scope and private evidence. The [runner](scripts/week6_ai_integration.py) is the script equivalent of the lab notebook.
+
+### Run the public demonstration
+
+Use Python 3.12 from the repository root. The [example](scripts/demo.py) exercises one permitted request and one blocked request. The local model is rebuilt from the 60 synthetic training records. No API key or separate model file is needed. Use original file bytes with LF line endings for the pinned training and registry JSON files.
+
+```bash
+python -m pip install -r requirements-week5.txt
+python -m scripts.demo
+```
+
+### Reproduce the graded experiment privately
+
+Only the instructor copy of Part C includes the private fixtures, answer keys and individual records. In that copy, use the same environment and run the following commands from its root. Choose fresh output directories. The first command repeats the recovery check. The second performs the configuration comparison, contract checks, security tests, clean import and integrated regression.
+
+```bash
+python -m scripts.recover ../recovery-rerun
+python -m scripts.week6_ai_integration ../integration-rerun
+```
+
+Private records include `evaluation/week6_configuration_comparison.csv`, `evaluation/week6_schema_checks.csv`, `evaluation/week6_security_tests.csv` and `evaluation/week6_integration_results.csv`. Resolve their response references in `private/week6_private_outputs.json`. Keep these files off public remotes.
+
+**Next milestone.** Confirm the separate Topic 4 audit, source permissions and local coverage. Obtain independent labels for new questions, especially paraphrases and competing hazard cues. Test end-to-end latency, citation accuracy and safe handling before considering a public demonstration with real data.

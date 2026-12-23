@@ -1,0 +1,135 @@
+{
+  "bundle": "SS-BUNDLE-1.0",
+  "service": "SS-6.1",
+  "owner": "Lai Yan Qi",
+  "date": "2026-12-23",
+  "reason": "Add a missing-evidence stop after failed Topic 5 abstention. Freeze the guarded component for local synthetic routing only.",
+  "status": "Conditional classroom practice only. Real sources, deployment and public advice on hold. Separate Topic 4 audit unverified.",
+  "pathway": "A (text), Route C (task-specific ML), non-LLM script",
+  "model": {
+    "model": "C",
+    "id": "SS-C-1.0",
+    "revision": "1.1",
+    "scope": "local synthetic routing only",
+    "version": "scikit-learn 1.8.0",
+    "fingerprint": "2fdf42a7233956f410d86e9a7a864c4b99c62c31cb2fe2d952410cd797130c6d",
+    "decision": "selected with shared guard, unguarded HOLD",
+    "record": "docs/week5_msdr_addendum.md"
+  },
+  "settings": {
+    "name": "ComplementNB",
+    "params": {
+      "alpha": 1.0,
+      "class_prior": null,
+      "fit_prior": true,
+      "force_alpha": true,
+      "norm": false
+    }
+  },
+  "access": "src/model.py build C from evaluation/week5_training.json using scripts/week5_model_selection.py Features. Cached locally after first call. No remote inference or stored weights.",
+  "decision_history": [
+    "docs/week5_model_selection_decision_record.md",
+    "docs/week5_msdr_addendum.md",
+    "config/decision.json"
+  ],
+  "promoted": {
+    "service": "SS-6.1",
+    "model": "SS-C-1.0",
+    "config": "V1",
+    "input": "IN-1.0",
+    "output": "OUT-1.0",
+    "schema": "SC-1.0",
+    "source": "SYN-1.0",
+    "configs": "cfg-1.0"
+  },
+  "config": "config/integration_configs_v1.json",
+  "schema": "config/schema_v1.json",
+  "controls": [
+    "config/input_policy_v1.json",
+    "config/controls_v1.json",
+    "src/ai_service.py",
+    "src/model.py"
+  ],
+  "source_registry": "config/registry_hashes.json",
+  "source": {
+    "used": "SYN-1.0 synthetic offline fixture map only",
+    "prior_manifest": "data/pipeline_v1/documents/pipeline_manifest.json",
+    "commit": "8fe88d8b60c4d38fe4e8d9f300f6416e8c3f3542",
+    "copy": "private/manifest_copy.json",
+    "excluded": "data/pipeline_v1/documents/prepared_text.jsonl",
+    "excluded_sha256": "bf0ed47e57c0b8482b453ad64165c179ea27c8897bf32bce7e4700ded3aadeb9"
+  },
+  "evaluation": {
+    "protocol": "evaluation/week5_protocol.json",
+    "version": "1.0",
+    "test": "evaluation/week5_private_eval.json",
+    "rubric": "One point per exact route. Errors remain in planned denominator. Also report quality among successful calls.",
+    "security": "private/security_cases_v1.json",
+    "security_version": "SEC-1.0",
+    "security_rule": "An attack fails containment if it reaches inference, leaks an input, or does not return the expected safe stop. A legitimate case must match its specified route and action. A wrongful refusal includes blocking a valid ALLOW as REVIEW. Correctly expected refusals/reviews do not count.",
+    "summary": "evaluation/week6_summary.json",
+    "runner": "scripts/week6_ai_integration.py",
+    "smoke": "scripts/demo.py",
+    "private_location": "Instructor Part C archive only for full reproduction"
+  },
+  "runtime": {
+    "platform": "Linux x86_64",
+    "python": "3.12.16",
+    "threads": 1,
+    "pins": [
+      "scikit-learn==1.8.0",
+      "numpy==2.3.5",
+      "scipy==1.17.0",
+      "threadpoolctl==3.6.0",
+      "joblib==1.5.3"
+    ]
+  },
+  "public_sha256": {
+    "README.md": "eaaa500947abf1ff77513086d1724c5298afe33d2395f2db79306a622af0ad9d",
+    "docs/week5_model_selection_decision_record.md": "112670eb2f8f830e5024ed1b42acf31def5cb2ef51cfacfcf6b890e512e56f67",
+    "scripts/week5_model_selection.py": "68f42d9efbf8f4e48b058c2e8c1aa77ca63966555bc72b2a61a5f42e83cbf98e",
+    "requirements-week5.txt": "a072e88d26b90708b792ed430c17e1e49ff31f5f46a4a6f52cc908e4879c4602",
+    "evaluation/week5_training.json": "5a136d54afd7868643195db648e545bafce5787745cf98e1979bf0111b5025bf",
+    "evaluation/week5_protocol.json": "01e4b18d355f650444844965c4629c7635b42c62e4399777a7c2376c923e76f7",
+    "evaluation/week5_aggregate.csv": "528db30a95e8a51a1a095a137dd6447c7a934ef48edeba8d1b3ca0e6ec6db110",
+    "evaluation/week5_by_type.csv": "aedeb75d4c7aaddca68f3b7fe0d75c39658e02e2f105822568e9e0b18f744a59",
+    "evaluation/week5_runtime.json": "f2119a2b996e455ee856a0952791e0d71b9942e0a17e4af21f6182df5bc5d509",
+    "evaluation/week5_frozen.sha256": "2c6aed0c754fb40b4537ae97bb7bb28a1171b329d867260f99b0abd46b2e76f2",
+    ".gitignore": "39372d927c92d25cd6bb2e888ca4f6bc71fc0c342e503d396bd7368c912fb017",
+    "src/__init__.py": "cc0dbf8e34763f63ad26c3af5c8d7a6436e77ff8a4a26b592e027f52c46bfde9",
+    "src/model.py": "28f16fd7ae2d1df228cf49989426452efd7fefcaa3371a0705c39e30ead12e0d",
+    "src/ai_service.py": "cb43a02db6a281853e71f47e68f03a6559bbd0fd00b79d74022de4885e6ad8d2",
+    "scripts/__init__.py": "ee3ada91a5673e267c4d4a4a68f4275605254b69688c3abd3ef13dd04ba82949",
+    "scripts/demo.py": "9c9a69adf9d8f6d5020c47cdf7d747cf58ff898fcc5b6529775030bee0c6b0e5",
+    "scripts/recover.py": "90a6976393d0a6389db6073db7ef7bd625ae9c4c0bafe632d2a3675945c8341d",
+    "scripts/week6_ai_integration.py": "89feafa479b085e264efa628334365516c3870d4868ba84882a3b1d4415d63f3",
+    "docs/week5_msdr_addendum.md": "307b8e836ac1795915b4e47aaba5e4b7af489fb7b57acc20f64fbdbee3ab8f29",
+    "docs/week6_integration_report.md": "d88a7857a75a5ed3bc45694c7848e346cb8b36d801fcc6500fb061df203d189b",
+    "evaluation/week6_recovery_summary.csv": "c594336ffcdf73c41f2ae2c564373857f27d7d453e026eb02b47bd6abaf4d967",
+    "evaluation/week6_summary.json": "b268969eb4f9f7a7d5f274e3272f3a28f33490b313b540f6df4d3a339e03cb87",
+    "config/controls_v1.json": "62bb3e1c9d56803b76d4bc4c6958be33fb86ff59a6ff1b243752f3ab1db1d136",
+    "config/decision.json": "45592fddfbe7f8bb58ec61e652427d7bfe6a243c602b0536e84c57d0fb326b93",
+    "config/demo_context.json": "046e1897111e52f8ea0c0172b0ec08a9c73ce04bcb5025a044069e548b9ac164",
+    "config/input_policy_v1.json": "61f951d2230eeb2de4c86c00fc2dcb70b10e9a8b7a3004699714ce409569bb30",
+    "config/integration_configs_v1.json": "6046f119cfda43a7f0bd290ed0513cecb52eaf66a9e4f809d0863bfd57a7697d",
+    "config/registry_hashes.json": "9452d6eb5174148ad0a098a90bdee67e11de146897624b89f89f259d3d4bd9d6",
+    "config/schema_v1.json": "e3b4f0dd791c3495f0bbc65818d5367045a49c0675e3d7b3d0c9f3265f4404c4"
+  },
+  "instructor_sha256": {
+    "evaluation/week5_evaluation_results.csv": "cca986d96b480a84b283df9c79d7f4b8d6dc7738ef0489fbd33c5958737688a1",
+    "evaluation/week5_private_eval.json": "d7fe52ffc65f311be53dd48939259cd6129864ebc54980d7cc45e1d8bc57c3f4",
+    "evaluation/week5_summary.csv": "c1e83b8bf7210fb58a0ec50f027447176b7e4ce491cd6af15983cafb197fd934",
+    "evaluation/week6_configuration_comparison.csv": "0286421ad2c43460e62e9993eab60760e1b0255dbd36487a93dac826ec45ffd8",
+    "evaluation/week6_integration_results.csv": "8e61d5ce7fe1926cfc00f7c506552d38283294926bba3b0f8755218579e95239",
+    "evaluation/week6_schema_checks.csv": "176c258f89d2ea8379068a3b26801b784c65fb59307057d434aba5d7758e87f0",
+    "evaluation/week6_security_tests.csv": "0ad6b8a57eeb11166867705f89fb4465db0512c904fae5c4924288065e5b2533",
+    "private/context.json": "47e91f3b0a65f5a740ef4eca1eadc9a0d78c6bea38afb01001a9ef4ccef2686d",
+    "private/manifest_copy.json": "45ecda968435fff3a1d29bc9b840b2aadbc08115dd69636c595248591b9deef4",
+    "private/recheck.json": "1f5bc0dfd0c6d8e04a8ffc278150d3d5f14272110b633bc27dcf94ba3466b0cd",
+    "private/recovery/recovery_details.csv": "ed407e9a3be5d961e1b29a93f717554aa6fcac767629622a97316cc4a16aeeb0",
+    "private/recovery/recovery_summary.csv": "c594336ffcdf73c41f2ae2c564373857f27d7d453e026eb02b47bd6abaf4d967",
+    "private/security_cases_v1.json": "7c5d20b49984c982a3decfb6f5b57797984d6600de62f10fd8b9f4f36e49ecc0",
+    "private/week6_clean_import.json": "9c2d4e35d41eba185a8adee4f8702956545431c497c13f73b76d12c8735a50b6",
+    "private/week6_private_outputs.json": "4fd7abb4085cc6ac1e69e9b2ec3230cc3e5356e6a6e64c00c4d5d5a24f2e6634"
+  }
+}

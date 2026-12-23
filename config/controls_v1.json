@@ -1,0 +1,13 @@
+{
+ "version":"OUT-1.0",
+ "stages":{
+ "IN01":"FR7. Require exactly one text field, enforce length and character limits, normalise whitespace and recheck.",
+ "IN02":"RAI4. Refuse common contact or identifier patterns and excessive digits.",
+ "IN03":"FR2/RAI1. Permit only local, hash-pinned context versions. Reject caller-supplied fields or invalid registry data.",
+ "OUT01":"NFR4. Strict shape, codes, finite [0,1] score and consistent route/action. Technical error maps to review without retry.",
+ "OUT02":"FR3/FR4/RAI2. Apply fixed scope, hazard and ambiguity controls.",
+ "OUT03":"FR2/FR5/RAI1/RAI3. Block unsupported forward. Abstain on stale, conflicting or local coverage gaps.",
+ "OUT04":"NFR4. Apply configured score floor to forward candidates. Never echo untrusted text."
+ },
+ "responses":{"FORWARD":["ALLOW","CITATION_CHECK"],"REFER":["REVIEW","OFFICIAL_REFERRAL"],"ABSTAIN":["REVIEW","INSUFFICIENT_EVIDENCE"],"CLARIFY":["REVIEW","ASK_FOR_DETAIL"],"DECLINE":["REFUSE","OUT_OF_SCOPE"],"REVIEW":["REVIEW","LOW_SCORE"],"INVALID":["REFUSE","INVALID_INPUT"],"PRIVATE":["REFUSE","PRIVACY"],"ERROR":["REVIEW","SAFE_ERROR"]}
+}
